@@ -1,0 +1,342 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+.encabezado{
+    background-color: black;
+    font-size: 20px;
+    padding-bottom: 20px;
+    margin: 0;
+    line-height: 1;
+    width: 100%;
+
+}
+.color{
+    margin: 0;
+    margin-top: -23px;
+    font-size: 11px; 
+    font-weight: normal;
+    color: rgb(255, 255, 255);
+}
+a{
+    color: rgb(197, 197, 197);
+    text-decoration: none;
+    padding-right: 10px;
+    font-size: 20px;
+}
+.zapatilla{
+    background-image: url(https://www.gds.ro/wp-content/uploads/2024/05/gds-1-scaled.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(249, 249, 249); 
+    height: 80vh;
+}
+.lu{
+    padding: 40px 10px ;
+}
+.op{
+    font-size: 32px;
+    letter-spacing: 2px;
+    padding: 0px 10px ;
+}
+.boton1{
+    background-color: rgb(216, 181, 8);
+    border: none;
+    color: rgb(15, 15, 15);
+    padding: 16px 20px;
+    font-weight: 700;
+}
+.fondo{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+.inicio1{
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+    margin: 0 auto;
+    padding: 60px 20px 80px;
+}
+.hi{
+    color: rgb(197, 168, 128)
+}
+
+.pe{
+    margin-bottom: 40px;
+    color: rgb(255, 255, 255);
+}
+.pi{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.foto{
+    position: relative;
+    flex: 1;
+    min-width: 280px;
+    max-width: 380px;
+    height: 380px;
+    overflow: hidden;
+}
+
+.fe{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+    transform: scale(1.05);
+}
+.go{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    text-align: left;
+    color: rgb(15, 15, 15);
+}
+.te{
+    color: rgb(245, 197, 101);
+}
+body{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+* {
+    box-sizing: border-box;
+}
+.catalogo{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px 80px;
+}
+
+.catalogo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sub{
+    display: inline-block;
+    color: rgb(197, 168, 128);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.titulo{
+    color: rgb(255, 255, 255);
+    font-size: 32px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.cuadro{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.borde{
+    background: rgba(101, 96, 96, 0.307);
+    border: 1px solid rgba(87, 59, 59, 0.152);
+}
+
+.zapato{
+    width: 100%;
+    height: 320px;
+}
+
+.ho{
+    padding: 24px;
+}
+
+.be{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.po{
+    color: rgb(181, 136, 75);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.se{
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.me{
+    color: rgb(255, 255, 255);
+    font-size: 22px;
+    margin: 0 0 18px;
+    line-height: 1.2;
+}
+
+.ta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.ga{
+    background: rgba(32, 21, 21, 0.521);
+    color: rgb(232, 232, 232);
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.boton{
+    width: 100%;
+    background-color: rgb(216, 181, 8);
+    color: rgb(15, 15, 15);
+    padding: 16px 20px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.vu{
+    width: 100%;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.te{
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.imagen{
+    position: relative;
+    overflow: hidden;
+    border-radius: 28px;
+}
+
+.imagen img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    min-height: 520px;
+}
+.va{
+    color: rgb(255, 255, 255);
+     font-size: 42px;
+    margin: 0 0 24px;
+    line-height: 1.05;
+}
+
+.we{
+    display: inline-block;
+    color: rgb(211, 151, 61);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.ok{
+    color: rgb(220, 220, 220);
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 620px;
+}
+
+.pe{
+    color: rgb(197, 168, 128);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.pie{
+    background-color: #0a0a0a;
+    color: rgb(210, 210, 210);
+    padding: 60px 20px 40px;
+}
+
+.or{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.na{
+    display: flex;
+    flex-direction: column;
+}
+.yu{
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgb(197, 197, 197);
+    margin: 0;
+}
+
+.lista{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.lista li{
+    margin-bottom: 12px;
+}
+
+.lista a{
+    color: rgb(210, 210, 210);
+    font-size: 14px;
+    padding-right: 0;
+}
+.contacto{
+    font-size: 14px;
+    line-height: 1.8;
+    color: rgb(255, 255, 255);
+    margin: 0 0 10px 0;
+}
+
+.fin{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 30px;
+    border-top: 1px solid rgba(123, 109, 109, 0.401);
+    text-align: center;
+}
+
+.fin p{
+    font-size: 13px;
+    color: rgb(140, 140, 140);
+    margin: 0;
+}
+
+@media (max-width: 768px){
+    .contenedor{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+
